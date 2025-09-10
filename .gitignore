@@ -1,0 +1,27 @@
+# Maven target directory
+/target/
+
+# Logs
+*.log
+
+# IDE files
+/.idea/
+/*.iml
+*.classpath
+*.project
+*.settings/
+
+# OS files
+.DS_Store
+
+# Environment files
+.env
+
+# Screenshots and docs (optional, if you don't want to commit them)
+/docs/screenshots/
+
+# Java build files
+*.class
+
+# Others
+*.swp
