@@ -17,9 +17,6 @@
 # Environment files
 .env
 
-# Screenshots and docs (optional, if you don't want to commit them)
-/docs/screenshots/
-
 # Java build files
 *.class
 
